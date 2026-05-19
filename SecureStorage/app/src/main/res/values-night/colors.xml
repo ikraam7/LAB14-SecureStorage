@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Semantic colors for Dark mode -->
+    <color name="background_color">#0D1117</color>
+    <color name="text_color_primary">#E6EDF3</color>
+    <color name="text_color_secondary">#8B949E</color>
+    <color name="field_background">#161B22</color>
+    <color name="field_stroke">#30363D</color>
+    <color name="accent_blue">#58A6FF</color>
+    <color name="hint_color">#3D4450</color>
+
+    <!-- Transparent en mode nuit -->
+    <color name="result_background">#00000000</color>
+    <color name="result_stroke">#58A6FF</color>
+</resources>

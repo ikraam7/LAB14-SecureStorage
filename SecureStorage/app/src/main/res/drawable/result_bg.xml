@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Utilise les couleurs sémantiques pour s'adapter au mode jour/nuit -->
+    <solid android:color="@color/result_background"/>
+    <stroke android:width="2dp" android:color="@color/result_stroke"/>
+    <corners android:radius="16dp"/>
+</shape>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Utilise la couleur de surface du thème (blanc en jour, gris foncé en nuit) -->
+    <solid android:color="?attr/colorSurface"/>
+    <!-- Utilise la couleur primaire du thème pour la bordure -->
+    <stroke android:width="2dp" android:color="@color/accent_blue"/>
+    <corners android:radius="12dp"/>
+</shape>

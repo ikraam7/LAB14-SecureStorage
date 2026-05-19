@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Semantic colors for Day/Night -->
+    <color name="background_color">#FFFFFF</color>
+    <color name="text_color_primary">#000000</color>
+    <color name="text_color_secondary">#666666</color>
+    <color name="field_background">#F6F8FA</color>
+    <color name="field_stroke">#D0D7DE</color>
+    <color name="accent_blue">#0969DA</color>
+    <color name="hint_color">#6E7781</color>
+
+    <!-- Couleurs pour le bloc Résultat -->
+    <color name="result_background">#E3F2FD</color>
+    <color name="result_stroke">#1E88E5</color>
+</resources>

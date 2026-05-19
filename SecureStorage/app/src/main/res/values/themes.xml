@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SecureStorage" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Remplace le mauve par votre bleu -->
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Supprime le mauve de la barre d'état -->
+        <item name="android:statusBarColor">@color/accent_blue</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.SecureStorage" parent="Base.Theme.SecureStorage" />
+</resources>

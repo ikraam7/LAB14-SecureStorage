@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Thème spécifique pour le mode nuit -->
+    <style name="Base.Theme.SecureStorage" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 1. Bandeau "Secure Storage" en NOIR -->
+        <item name="colorPrimary">#000000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- 2. Fond de l'écran (Noir profond) -->
+        <item name="colorSurfaceContainerLowest">#000000</item>
+        <item name="android:windowBackground">#000000</item>
+
+        <!-- 3. Cartes (Parties anciennement blanches) en GRIS FONCÉ -->
+        <item name="colorSurface">#1A1C1E</item>
+        <item name="colorOnSurface">#E2E2E6</item>
+
+        <!-- 4. Zone RÉSULTAT en gris légèrement différent ou plus sombre -->
+        <item name="colorSurfaceVariant">#222428</item>
+        <item name="colorOnSurfaceVariant">#C2C6CF</item>
+
+        <!-- Bordures des champs -->
+        <item name="colorOutline">#3F4753</item>
+
+        <!-- Barre d'état en haut en noir -->
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
